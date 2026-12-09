@@ -157,7 +157,7 @@ git clone https://github.com/Axcel-Designs/beTechified-StudentRecordAPI.git
 **2. Navigate into the project directory**
 
 ```bash
-cd student-record-api
+cd beTechified-StudentRecordAPI
 ```
 
 **3. Install dependencies**
@@ -209,7 +209,7 @@ The Postman collection will be included in this repository for easy access and t
 The project may follow this folder structure:
 
 ```text
-student-record-api/
+beTechified-StudentRecordAPI/
 │
 ├── controllers/
 │   └── studentController.js
@@ -227,6 +227,8 @@ student-record-api/
 └── README.md
 ```
 
+The actual structure may vary depending on the team's implementation.
+
 ## Team Collaboration and Contributions
 
 This project is a collaborative capstone project developed by Group 2. Each team member contributes according to their assigned responsibilities, skills, and areas of interest.
@@ -239,12 +241,14 @@ The following section acknowledges members who contributed to the planning, deve
 
 | S/N | Team Member | Role / Area of Contribution | GitHub |
 | --- | --- | --- | --- |
-| 1 | Member Name | Backend Development / API Implementation | @github-username |
-| 2 | Member Name | API Testing / Postman Documentation | N/A |
-| 3 | Member Name | Research / Technical Documentation | N/A |
-| 4 | Member Name | Project Presentation / Slides | N/A |
-| 5 | Member Name | Debugging / Testing / Quality Assurance | @github-username |
-| 6 | Member Name | Project Coordination / Demonstration | N/A |
+| 1 | Acha K. Excel | Backend Development / API Implementation | @github-axceldesigns |
+<!-- | 2 | Member Name | API Testing / Postman Documentation | N/A | -->
+<!-- | 3 | Member Name | Research / Technical Documentation | N/A | -->
+<!-- | 4 | Member Name | Project Presentation / Slides | N/A | -->
+<!-- | 5 | Member Name | Debugging / Testing / Quality Assurance | @github-username | -->
+<!-- | 6 | Member Name | Project Coordination / Demonstration | N/A | -->
+
+*Replace the sample entries with the actual names and contributions of Group 2 members.*
 
 ### Contribution Categories
 
@@ -260,11 +264,158 @@ Team members may contribute in one or more of the following areas:
 
 ### GitHub Contribution Guidelines
 
-GitHub commits will reflect the contributions of members who actively participate in source code development.
+To ensure smooth collaboration and proper version control, Group 2 will use a **branch-based Git workflow**.
 
-<!-- Not every team member is required to make code commits. Members assigned responsibilities outside coding are equally acknowledged for their actual contributions to the project. -->
+Every member assigned a development or repository task should work on their own individual branch rather than making changes directly to the `main` branch.
 
-We believe that successful teamwork involves different skills and responsibilities, and every meaningful contribution plays a part in achieving the project's objectives.
+The `main` branch will contain the stable and reviewed version of the project.
+
+#### 1. Clone the Repository
+
+Clone the project repository to your local machine:
+
+```bash
+git clone https://github.com/Axcel-Designs/beTechified-StudentRecordAPI.git
+```
+
+Navigate into the project directory:
+
+```bash
+cd beTechified-StudentRecordAPI
+```
+
+#### 2. Get the Latest Changes
+
+Before creating your branch, ensure you have the latest version of the project:
+
+```bash
+git pull origin main
+```
+
+#### 3. Create Your Individual Branch
+
+Each member should create a branch based on their name and assigned task.
+
+**Branch naming convention:**
+
+```text
+member-name/task-name
+```
+
+**Examples:**
+
+```bash
+git checkout -b member-name/student-routes
+```
+
+```bash
+git checkout -b member-name/student-controller
+```
+
+```bash
+git checkout -b member-name/api-testing
+```
+
+```bash
+git checkout -b member-name/documentation
+```
+
+Use your own name or GitHub username in place of `member-name`.
+
+#### 4. Work on Your Assigned Task
+
+Make changes only related to your assigned responsibility.
+
+Before committing, ensure your work is properly tested and does not introduce unnecessary changes.
+
+#### 5. Commit Your Changes
+
+Stage your changes:
+
+```bash
+git add .
+```
+
+Commit using a meaningful commit message:
+
+```bash
+git commit -m "feat: implement student CRUD operations"
+```
+
+Examples of commit messages:
+
+```bash
+git commit -m "feat: add student API routes"
+```
+
+```bash
+git commit -m "fix: resolve student retrieval error"
+```
+
+```bash
+git commit -m "docs: update project documentation"
+```
+
+```bash
+git commit -m "test: add student API test cases"
+```
+
+#### 6. Push Your Branch to GitHub
+
+Push your individual branch to the remote repository:
+
+```bash
+git push -u origin your-branch-name
+```
+
+For example:
+
+```bash
+git push -u origin member-name/student-routes
+```
+
+**Important:** Always push to your individual branch, not directly to `main`.
+
+#### 7. Create a Pull Request
+
+After pushing your branch:
+
+1. Open the Group 2 GitHub repository.
+2. Click **Compare & pull request**.
+3. Set the base branch to `main`.
+4. Select your individual branch as the compare branch.
+5. Provide a descriptive title and summary of your work.
+6. Click **Create pull request**.
+7. Wait for the repository owner or assigned reviewer to review your changes.
+8. Once approved, your changes can be merged into `main`.
+
+#### 8. Keep Your Branch Updated
+
+Before continuing work, synchronize your branch with the latest changes from `main`:
+
+```bash
+git switch main
+git pull origin main
+git switch your-branch-name
+git merge main
+```
+
+Resolve any merge conflicts before pushing your updated branch.
+
+### Collaboration Rules
+
+To maintain an organized repository, all members are expected to follow these guidelines:
+
+- Each coding contributor should use an individual branch.
+- Do not push directly to the `main` branch.
+- Do not work on another member's branch without permission.
+- Use meaningful commit messages.
+- Work on assigned tasks and avoid unnecessary changes to other members' work.
+- Test your changes before creating a Pull Request.
+- All Pull Requests should be reviewed before merging into `main`.
+- Communicate with the group when you encounter issues or need assistance.
+
+**Our Goal:** To practise real-world collaborative software development using Git, GitHub, individual branches, commits, and Pull Requests.
 
 ## Expected Deliverables
 
