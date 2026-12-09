@@ -4,7 +4,9 @@
   "description": "A RESTful API built with **Node.js and Express.js** for managing student records. The API provides endpoints to create, retrieve, update, and delete student information using standard CRUD (Create, Read, Update, Delete) operations.",
   "main": "app.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node index.js",
+    "dev": "nodemon index.js"
   },
   "repository": {
     "type": "git",
@@ -21,5 +23,8 @@
   "dependencies": {
     "dotenv": "^18.0.10",
     "express": "^5.3.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
   }
 }
