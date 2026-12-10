@@ -5,15 +5,15 @@
   "main": "app.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "start": "node index.js",
-    "dev": "nodemon index.js"
+    "start": "node app.js",
+    "dev": "nodemon app.js"
   },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/Axcel-Designs/beTechified-StudentRecordAPI.git"
   },
   "keywords": [],
-  "author": "",
+  "author": "Acha K. Excel",
   "license": "ISC",
   "type": "commonjs",
   "bugs": {
